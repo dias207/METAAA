@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="kk">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SweetBox — Online Bakery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container nav">
+      <div class="logo">SweetBox</div>
+      <nav class="desktop-nav">
+        <a href="#home">Басты</a>
+        <a href="#catalog">Каталог</a>
+        <a href="#about">Біз туралы</a>
+        <a href="#contact">Байланыс</a>
+      </nav>
+      <button class="header-btn">Тапсырыс беру</button>
+    </div>
+  </header>
+
+  <!-- WEBSITE VERSION -->
+  <main class="website-version">
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="tag">Онлайн-кондитерская</p>
+          <h1>Торттар, десерттер, капкейктер және тәтті жинақтар</h1>
+          <p class="hero-desc">
+            SweetBox арқылы мерекеңізге немесе сыйлыққа арналған тәтті өнімдерді оңай таңдап, онлайн тапсырыс беріңіз.
+          </p>
+          <div class="hero-actions">
+            <button class="btn primary" onclick="scrollToCatalog()">Каталогқа өту</button>
+            <button class="btn secondary">Қалай жұмыс істейді</button>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card large-card"></div>
+          <div class="hero-mini-row">
+            <div class="hero-card small-card"></div>
+            <div class="hero-card small-card"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section">
+      <div class="container">
+        <div class="section-top">
+          <h2>Категориялар</h2>
+          <p>Қажет тәтті өніміңізді таңдаңыз</p>
+        </div>
+
+        <div class="category-grid">
+          <div class="category-card">
+            <div class="placeholder-box"></div>
+            <h3>Торттар</h3>
+            <p>Туған күн, мереке, арнайы тапсырыс</p>
+          </div>
+
+          <div class="category-card">
+            <div class="placeholder-box"></div>
+            <h3>Капкейктер</h3>
+            <p>Жеңіл әрі әдемі тәттілер</p>
+          </div>
+
+          <div class="category-card">
+            <div class="placeholder-box"></div>
+            <h3>Десерттер</h3>
+            <p>Күнделікті немесе мерекелік таңдау</p>
+          </div>
+
+          <div class="category-card">
+            <div class="placeholder-box"></div>
+            <h3>Сладкие наборы</h3>
+            <p>Сыйлыққа арналған жинақтар</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATALOG -->
+    <section class="section alt" id="catalog">
+      <div class="container">
+        <div class="section-top">
+          <h2>Танымал өнімдер</h2>
+          <p>Ең көп таңдалатын тәттілер</p>
+        </div>
+
+        <div class="search-row">
+          <input type="text" placeholder="Өнім іздеу..." />
+          <button class="btn primary">Іздеу</button>
+        </div>
+
+        <div class="product-grid">
+          <div class="product-card">
+            <div class="product-image"></div>
+            <span class="badge">Торт</span>
+            <h3>Chocolate Cake</h3>
+            <p>Нәзік кремі бар шоколадты торт</p>
+            <div class="product-bottom">
+              <strong>8 500 ₸</strong>
+              <button class="btn small-btn" onclick="openModal('Chocolate Cake', '8 500 ₸')">Қарау</button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image"></div>
+            <span class="badge">Капкейк</span>
+            <h3>Cupcake Box</h3>
+            <p>6 дана түрлі дәмдегі капкейктер</p>
+            <div class="product-bottom">
+              <strong>5 200 ₸</strong>
+              <button class="btn small-btn" onclick="openModal('Cupcake Box', '5 200 ₸')">Қарау</button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image"></div>
+            <span class="badge">Десерт</span>
+            <h3>Berry Dessert</h3>
+            <p>Жемісті жеңіл десерт</p>
+            <div class="product-bottom">
+              <strong>4 900 ₸</strong>
+              <button class="btn small-btn" onclick="openModal('Berry Dessert', '4 900 ₸')">Қарау</button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image"></div>
+            <span class="badge">Набор</span>
+            <h3>Sweet Gift Box</h3>
+            <p>Арнайы сыйлыққа арналған тәтті жинақ</p>
+            <div class="product-bottom">
+              <strong>11 000 ₸</strong>
+              <button class="btn small-btn" onclick="openModal('Sweet Gift Box', '11 000 ₸')">Қарау</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-top">
+          <h2>Қалай жұмыс істейді</h2>
+          <p>Тапсырыс беру процесі өте оңай</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-number">1</div>
+            <h3>Өнімді таңдау</h3>
+            <p>Каталогтан өзіңізге ұнаған тәтті өнімді табыңыз</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-number">2</div>
+            <h3>Тапсырыс беру</h3>
+            <p>Өнімді себетке қосып, мәліметтерді толтырыңыз</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-number">3</div>
+            <h3>Растау</h3>
+            <p>Тапсырысыңыз қабылданады және біз сізбен байланысамыз</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ORDER FORM -->
+    <section class="section alt" id="contact">
+      <div class="container order-layout">
+        <div class="order-info">
+          <p class="tag">Тапсырыс</p>
+          <h2>Тәтті тапсырысыңызды қазір беріңіз</h2>
+          <p>
+            Торт, десерт немесе капкейк тапсырыс бергіңіз келсе, форманы толтырыңыз.
+          </p>
+
+          <div class="contact-box">
+            <div class="contact-line"></div>
+            <div class="contact-line short"></div>
+            <div class="contact-line"></div>
+          </div>
+        </div>
+
+        <form class="order-form" onsubmit="submitOrder(event)">
+          <h3>Тапсырыс формасы</h3>
+          <input type="text" placeholder="Атыңыз" required />
+          <input type="tel" placeholder="Телефон нөмірі" required />
+          <input type="text" placeholder="Қай өнім керек?" required />
+          <input type="date" required />
+          <textarea placeholder="Қосымша ескерту"></textarea>
+          <button type="submit" class="btn primary full-btn">Тапсырыс беру</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- MOBILE APP VERSION -->
+  <section class="mobile-showcase">
+    <div class="container">
+      <div class="section-top">
+        <h2>Мобильді қосымша нұсқасы</h2>
+        <p>SweetBox мобильді интерфейс preview</p>
+      </div>
+
+      <div class="mobile-app-row">
+        <!-- Screen 1 -->
+        <div class="mobile-screen">
+          <div class="mobile-top">
+            <h3>SweetBox</h3>
+            <div class="avatar"></div>
+          </div>
+
+          <div class="mobile-banner">
+            <p>Арнайы ұсыныс</p>
+            <h4>Туған күнге арналған торттар</h4>
+            <button class="btn primary small-mobile-btn">Қазір қарау</button>
+          </div>
+
+          <h4 class="mobile-title">Категориялар</h4>
+          <div class="mobile-chips">
+            <span>Торттар</span>
+            <span>Капкейктер</span>
+            <span>Десерттер</span>
+          </div>
+
+          <div class="mobile-mini-grid">
+            <div class="mini-box"></div>
+            <div class="mini-box"></div>
+          </div>
+
+          <div class="bottom-nav">
+            <span class="active-nav">Басты</span>
+            <span>Каталог</span>
+            <span>Себет</span>
+            <span>Профиль</span>
+          </div>
+        </div>
+
+        <!-- Screen 2 -->
+        <div class="mobile-screen">
+          <div class="mobile-top">
+            <h3>Каталог</h3>
+            <div class="avatar"></div>
+          </div>
+
+          <input class="mobile-input" type="text" placeholder="Өнім іздеу..." />
+
+          <div class="mobile-product-card">
+            <div class="mobile-product-image"></div>
+            <h4>Chocolate Cake</h4>
+            <p>8 500 ₸</p>
+          </div>
+
+          <div class="mobile-product-card">
+            <div class="mobile-product-image"></div>
+            <h4>Cupcake Box</h4>
+            <p>5 200 ₸</p>
+          </div>
+
+          <div class="bottom-nav">
+            <span>Басты</span>
+            <span class="active-nav">Каталог</span>
+            <span>Себет</span>
+            <span>Профиль</span>
+          </div>
+        </div>
+
+        <!-- Screen 3 -->
+        <div class="mobile-screen">
+          <div class="mobile-top">
+            <h3>Өнім</h3>
+            <div class="avatar"></div>
+          </div>
+
+          <div class="mobile-large-image"></div>
+          <h4>Chocolate Cake</h4>
+          <p class="muted">Нәзік кремі бар шоколадты торт</p>
+          <div class="price-line">
+            <strong>8 500 ₸</strong>
+          </div>
+          <button class="btn primary full-btn">Себетке қосу</button>
+
+          <div class="bottom-nav">
+            <span>Басты</span>
+            <span class="active-nav">Каталог</span>
+            <span>Себет</span>
+            <span>Профиль</span>
+          </div>
+        </div>
+
+        <!-- Screen 4 -->
+        <div class="mobile-screen">
+          <div class="mobile-top">
+            <h3>Себет</h3>
+            <div class="avatar"></div>
+          </div>
+
+          <div class="cart-item">
+            <div class="cart-thumb"></div>
+            <div>
+              <h4>Chocolate Cake</h4>
+              <p>1 дана</p>
+            </div>
+          </div>
+
+          <div class="cart-item">
+            <div class="cart-thumb"></div>
+            <div>
+              <h4>Cupcake Box</h4>
+              <p>1 дана</p>
+            </div>
+          </div>
+
+          <div class="price-summary">
+            <span>Жалпы:</span>
+            <strong>13 700 ₸</strong>
+          </div>
+
+          <button class="btn primary full-btn">Тапсырыс беру</button>
+
+          <div class="bottom-nav">
+            <span>Басты</span>
+            <span>Каталог</span>
+            <span class="active-nav">Себет</span>
+            <span>Профиль</span>
+          </div>
+        </div>
+
+        <!-- Screen 5 -->
+        <div class="mobile-screen">
+          <div class="mobile-top">
+            <h3>Растау</h3>
+            <div class="avatar"></div>
+          </div>
+
+          <div class="success-circle">✓</div>
+          <h3 class="center">Тапсырыс қабылданды!</h3>
+          <p class="center muted">Біз сізбен жақын арада байланысамыз</p>
+
+          <button class="btn primary full-btn">Басты бетке оралу</button>
+
+          <div class="bottom-nav">
+            <span class="active-nav">Басты</span>
+            <span>Каталог</span>
+            <span>Себет</span>
+            <span>Профиль</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT MODAL -->
+  <div class="modal" id="productModal">
+    <div class="modal-box">
+      <button class="close-btn" onclick="closeModal()">×</button>
+      <div class="modal-image"></div>
+      <h2 id="modalTitle">Product Name</h2>
+      <p>Бұл өнім онлайн тапсырысқа қолжетімді.</p>
+      <div class="modal-bottom">
+        <strong id="modalPrice">0 ₸</strong>
+        <button class="btn primary">Себетке қосу</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUCCESS POPUP -->
+  <div class="success-popup" id="successPopup">
+    <div class="success-popup-box">
+      <div class="success-circle">✓</div>
+      <h3>Тапсырыс сәтті жіберілді!</h3>
+      <p>Біз сізбен жақын арада хабарласамыз.</p>
+      <button class="btn primary" onclick="closeSuccess()">Жабу</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <div>
+        <h3>SweetBox</h3>
+        <p>Онлайн-кондитерская</p>
+      </div>
+      <div>
+        <p>© 2026 SweetBox. Барлық құқықтар қорғалған.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
